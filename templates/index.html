@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resume Screening Dashboard</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f7fb; color: #1a1a1a; }
+      .container { max-width: 1100px; margin: 0 auto; }
+      .hero { background: #ffffff; border-radius: 10px; padding: 24px; box-shadow: 0 1px 8px rgba(0,0,0,.08); margin-bottom: 24px; }
+      table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+      th, td { padding: 12px 14px; border-bottom: 1px solid #e1e5ea; text-align: left; }
+      th { background: #f0f4ff; font-weight: 700; }
+      tr:hover { background: #f3f7ff; }
+      .keyword { display: inline-block; margin: 4px 6px 4px 0; padding: 6px 10px; background: #e8f0ff; border-radius: 999px; font-size: 0.9rem; }
+      .note { color: #4d4d4d; margin-top: 8px; }
+      .footer { margin-top: 24px; font-size: 0.95rem; color: #555; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <h1>Resume Screening Dashboard</h1>
+        <p class="note">This page loads resumes from <strong>resumes.csv</strong> and the job description from <strong>job_description.txt</strong>. Results are saved to <strong>{{ output_file }}</strong>.</p>
+        <p class="note">Preferred experience extracted from the job description: <strong>{{ preferred_experience }} years</strong>.</p>
+        <div>
+          <strong>Keywords:</strong>
+          {% for keyword in required_keywords %}
+            <span class="keyword">{{ keyword }}</span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="hero">
+        <h2>Top Candidates</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Skill Match</th>
+              <th>Experience</th>
+              <th>Total Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for candidate in candidates %}
+              <tr>
+                <td>{{ candidate.rank }}</td>
+                <td>{{ candidate.candidate_name }}</td>
+                <td>{{ candidate.email }}</td>
+                <td>{{ "%.2f" | format(candidate.skill_match_score) }}%</td>
+                <td>{{ candidate.experience_years }}</td>
+                <td>{{ "%.2f" | format(candidate.total_score) }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="footer">
+        <p>Open <strong>http://localhost:5000/</strong> in your browser to use the app.</p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+candidate_name,email,skills,experience_years,education,resume_text,skill_match_score,experience_score,total_score,rank
+Neha Gupta,neha.gupta@email.com,"['python', 'numpy', 'statistics', 'deep learning']",5,master of science in data science,implemented neural network experiments and statistical modeling for academic projects,0.0,100.0,40.0,1
+Sara Ali,sara.ali@email.com,"['python', 'pandas', 'numpy', 'sql', 'problem solving']",6,bachelor of information technology,led a small analytics team and delivered predictive insights using python stack,0.0,100.0,40.0,2
+Priya Singh,priya.singh@email.com,"['java', 'python', 'pandas', 'data analysis', 'teamwork']",4,master of computer applications,performed data cleaning and exploratory data analysis with pandas and python,0.0,80.0,32.0,3
+Rahul Sharma,rahul.sharma@email.com,"['python', 'pandas', 'numpy', 'sql', 'machine learning']",3,bachelor of technology in computer science,built machine learning models using python and numpy developed data dashboards with pandas and sql,0.0,60.0,24.0,4
+Vikram Rao,vikram.rao@email.com,"['sql', 'power bi', 'python', 'pandas']",3,bachelor of engineering,built etl pipelines and reporting solutions for operations data,0.0,60.0,24.0,5
+Ankit Verma,ankit.verma@email.com,"['python', 'sql', 'excel', 'communication']",2,bachelor of engineering,worked on student analytics project and automated reports with python and sql,0.0,40.0,16.0,6
+Kiran Patel,kiran.patel@email.com,[],2,bachelor of technology,completed internship projects involving data cleaning and stakeholder reporting,0.0,40.0,16.0,7
+Aman Khan,aman.khan@email.com,"['html', 'css', 'javascript', 'react']",1,bachelor of computer science,frontend intern focusing on responsive ui development and api integration,0.0,20.0,8.0,8
